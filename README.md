@@ -162,4 +162,4 @@ MIT License - feel free to use this template for your own portfolio!
 
 ---
 
-**Made with passion by [Your Name]** | [Portfolio](https://yourportfolio.com) | [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
+**Made with passion by Shugan** | [Portfolio](https://saif-shugan.great-site.net) | [LinkedIn](https://linkedin.com/in/saifshugan) | [GitHub](https://github.com/HackerZ35)
